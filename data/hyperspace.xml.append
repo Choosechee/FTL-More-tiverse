@@ -158,8 +158,8 @@
     <mod-append:script>zx_scripts/zx_lua.lua</mod-append:script>
 </mod:findLike>
 -->
-
-
-
+<mod:findLike type="scripts">
+    <mod-append:script>data/zx_scripts/zx_bigone.lua</mod-append:script>
+</mod:findLike>
 
 
