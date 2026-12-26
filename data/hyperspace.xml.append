@@ -134,6 +134,23 @@
 	</mod-append:customShip>
 </mod:findLike>
 
+	<mod-append:customShip name="MU_PIRATE_SLUG_REMOTETOMB">
+		<shipIcons>
+			<shipIcon>icon_threat</shipIcon>
+			<shipIcon>icon_sluggel</shipIcon>
+		</shipIcons>
+		<crew>
+			<unique_zx_remotetomb room="1" name="RemoteTomb"/> <!--teleporter-->
+			<slug room="4" name="Asa"/> <!--weapons-->
+			<slug_ranger room="1" name="Nolake"/> <!--teleporter-->
+			<rock_crusader room="2" name="Rae"/> <!--piloting-->
+			<slug_ranger room="5" name="Astr0"/> <!--shields-->
+			<mantis_free room="8" name="Sana"/> <!--engines-->
+			<engi_separatist room="0" name="Jester"/> <!--doors-->
+		</crew>
+		<noFuelStalemate/>
+	</mod-append:customShip>
+
 <!-- <mod:findLike type="scripts">
     <mod-append:script>zx_scripts/zx_lua.lua</mod-append:script>
 </mod:findLike>

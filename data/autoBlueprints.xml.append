@@ -185,6 +185,38 @@
 	<aug name="EX_DRONE_SPEED" />
 </shipBlueprint>
 
+<shipBlueprint name="MU_PIRATE_SLUG_REMOTETOMB" layout="mu_pirate_slug_remotetomb" img="mu_pirate_slug_remotetomb">
+	<class>The RemoteTomb</class>
+	<minSector>1</minSector>
+	<maxSector>8</maxSector>
+	<systemList>
+		<cloaking power="1" max="3" room="7" start="true" />
+		<doors power="1" max="2" room="0" start="true" />
+		<engines power="2" max="3" room="8" start="true" />
+		<medbay power="2" max="3" room="3" start="true" />
+		<mind power="1" max="2" room="6" start="true" />
+		<oxygen power="1" max="2" room="9" start="true" />
+		<pilot power="1" max="2" room="2" start="true" />
+		<shields power="2" max="10" room="5" start="true" />
+		<teleporter power="1" max="2" room="1" start="true" />
+		<weapons power="8" max="8" room="4" start="true" />
+	</systemList>
+	<weaponSlots>4</weaponSlots>
+	<droneSlots>0</droneSlots>
+	<weaponList missiles="12" count="4">
+		<weapon name="LASER_BURST_3" />
+		<weapon name="SHOTGUN_ION" />
+		<weapon name="BEAM_2_PLAYER" />
+		<weapon name="MISSILES_2" />
+	</weaponList>
+	<droneList drones="0" count="0" />
+	<health amount="13" />
+	<maxPower amount="18" />
+	<boardingAI>sabotage</boardingAI>
+	<aug name="SLUG_GEL" />
+	<aug name="SPEED_SUITS" />
+</shipBlueprint>
+
 </FTL>
 
 
