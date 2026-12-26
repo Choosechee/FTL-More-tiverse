@@ -468,4 +468,43 @@
 	<weaponArt>zx_hellfire_1</weaponArt>
 	<iconImage>missile</iconImage>
 </weaponBlueprint>
+<weaponBlueprint name="ZX_BIGONE">
+	<type>MISSILES</type>
+	<title>The 'Big One'</title>
+	<short>'Big One'</short>
+	<desc>This Unholy Prototype by Arcadia Research and Development is a minature Thermonuclear Warhead. Originally it wasnt meant to be used in Ship-to-Ship Combat, but due to it being stolen by Free Mantis 'Cowboys' it is now being used to cause havoc among the Multiverse.</desc>
+	<tooltip>Fires 1 missile; 4 Self Damage; 8 damage; pierces all shields; high breach and fire chance; consumes 2 Missiles</tooltip>
+	<damage>8</damage>
+	<accuracyMod>10</accuracyMod>
+	<missiles>2</missiles>
+	<speed>15</speed>
+	<shots>1</shots>
+	<sp>10</sp>
+	<fireChance>7</fireChance>
+	<breachChance>7</breachChance>
+	<stunChance>7</stunChance>
+	<stun>5</stun>
+	<cooldown>20</cooldown>
+	<power>4</power>
+	<cost>200</cost>
+	<bp>7</bp>
+	<rarity>3</rarity>
+	<image>zx_bigone_projectile</image>
+	<launchSounds>
+		<sound>ancient_missile</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>explosion_heavy</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>zx_bigone</weaponArt>
+	<iconImage>missile</iconImage>
+</weaponBlueprint>
 
