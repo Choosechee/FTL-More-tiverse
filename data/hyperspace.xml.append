@@ -132,7 +132,10 @@
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
-</mod:findLike>
+	
+	
+	
+	
 
 	<mod-append:customShip name="MU_PIRATE_SLUG_REMOTETOMB">
 		<shipIcons>
@@ -150,7 +153,7 @@
 		</crew>
 		<noFuelStalemate/>
 	</mod-append:customShip>
-
+</mod:findLike>
 <!-- <mod:findLike type="scripts">
     <mod-append:script>zx_scripts/zx_lua.lua</mod-append:script>
 </mod:findLike>

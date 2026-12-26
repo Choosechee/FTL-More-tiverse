@@ -229,6 +229,18 @@ Sentient Weapons speak like this :
        </choice>
 </event>
 
+
+<ship name="REMOTETOMB" auto_blueprint="MU_PIRATE_SLUG_REMOTETOMB">
+        <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
+    </ship>
+
+<event name="REMOTETOMB_TEST">
+        <text>youre a bitch</text>
+        <ship load="REMOTETOMB" hostile="true"/>
+</event>
+
+
+
 <!-- Events to add: SWs trying to convert their weapons to mining gear in order to get FTL fuel from asteroids
 group of SWs forcing a fleeing autoship to hide near a star to charge FTL
 Engi elite attacking a planetside factory under construction by the SWs
