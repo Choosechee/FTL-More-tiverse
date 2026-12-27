@@ -239,7 +239,85 @@ Sentient Weapons speak like this :
         <ship load="REMOTETOMB" hostile="true"/>
 </event>
 
-
+<event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined.-->
+    <preventQuest/>
+	<beaconType id="map_icon_transport" global="true" req="LOOT_COMPASS">
+		<color r="255" g="186" b="0" a="1"/>
+		<unvisitedTooltip>An unvisited location.</unvisitedTooltip>
+		<visitedTooltip>Explored location. Nothing left of interest.</visitedTooltip>
+		<undiscoveredTooltip>An unvisited location.</undiscoveredTooltip>
+	</beaconType>
+    <text>This beacon appears to have been constructed recently, a fact that you struggle to reconcile with its dangerous proximity to a star until you see the partial array of reflector panels around it. More are slowly being launched by a number of installations on nearby planetoids and asteroids in stable orbit around the star. The panels seem to be parts of a work-in-progress Dyson Swarm, focusing the sun's radiation on a partially-constructed station of already considerable size which is equipped with immense photovoltaic panels covering most of its surface. A transport ship of Sentient Weapon design is currently undocking from the otherwise unprotected power station and preparing to make an FTL jump out of the system.</text>
+    <ship load="SENTIENT_WEAPON_ZX_TRANSPORT" hostile="false"/>
+    <environment type="sun"/>
+    <choice>
+    <text>Any special tech created by the Sentient Weapons will certainly be of great military value. Attack!</text>
+            <event>
+            <text>You prepare to secure their cargo by force.</text>
+            <ship hostile="true"/>
+            <choice hidden="true">
+                <text>Continue...</text>
+                <event load="MORALITY_UPDATE_SW_FIGHT"/>
+            </choice>
+        </event>
+    </choice>
+    <choice req="SW_CREW_MORAL">
+        <text>(Sentient Weapon Elite + Good Reputation) Hail the transport.</text>
+        <event>
+            <text>Your Elite Sentient Weapon hails the transport, immediately sending and recieving encrypted text packets back and forth at a speed that makes you look away from your display screen as the rapidly scrolling text creates a strobe-like effect. Fifty seconds later, it turns to you. "Captain. [Transport] contains [Armaments] vital to (classified mission). However, your actions and [my] willingness to vouch for you, in combination with the importance of (your mission) make you an acceptable alternative recipient of [Armaments] provided your willingness to (pay) for the resource cost of (manufacturing)."</text>
+            <choice>
+				<text>Buy the cargo.</text>
+				<event>
+					<text>The transaction is done. With the looks of it, this piece of equipment might prove useful.</text>
+					<item name="LIST_LOOT_SW"/>
+					<item_modify>
+						<item type="scrap" min="-85" max="-70"/>
+					</item_modify>
+					<choice>
+						<text>Continue...</text>
+					</choice>
+				</event>
+			</choice>
+			<choice>
+				<text>Refuse and attack the transport.</text>
+				<event>
+					<text>You prepare to secure their cargo by force.</text>
+					<ship hostile="true"/>
+					<choice hidden="true">
+						<text>Continue...</text>
+						<event load="MORALITY_UPDATE_SW_FIGHT"/>
+					</choice>
+				</event>
+			</choice>
+			<choice hidden="true">
+				<text>Nevermind.</text>
+				<event>
+					<text>The transport immediately cuts communications and resumes its FTL jump preparations. Shortly afterward, it jumps out of the system, leaving you to watch the reflector panels orbiting the sun and ponder your options for destroying the Multiverse Flagship dispatched to subjugate this timeline for the Rebels' growing empire and war machine.</text>
+					<choice hidden="true">
+						<text>Do something onboard the ship.</text>
+						<event load="STORAGE_CHECK"/>
+					</choice>
+					<choice hidden="true">
+						<text>Do nothing.</text>
+						<event/>
+					</choice>
+				</event>
+			</choice>
+        </event>
+    </choice>
+    <choice>
+        <text>Don't do anything rash.</text>
+        <event>
+            <text>The ship soon jumps out of the system, leaving you to watch the reflector panels orbiting the sun and ponder your options for destroying the Multiverse Flagship dispatched to subjugate this timeline for the Rebels' growing empire and war machine.</text>
+                <choice hidden="true">
+                <text>Do something aboard the ship.</text>
+                <event load="STORAGE_CHECK"/>
+            </choice>
+        <choice hidden ="true"/>
+        <text>Do nothing.</text>
+        <event/>
+    </choice>
+</event>
 
 <!-- Events to add: SWs trying to convert their weapons to mining gear in order to get FTL fuel from asteroids
 group of SWs forcing a fleeing autoship to hide near a star to charge FTL
