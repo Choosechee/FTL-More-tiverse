@@ -169,3 +169,13 @@
 		<name>rep_sw</name>
 	</req>
 </req>
+
+<mod:findLike type="ships" limit="1">
+	<mod-append:ship name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE" a="true" b="false" c="false" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE">
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<crewLimit>8</crewLimit>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+</mod:findLike>
+

@@ -251,8 +251,8 @@ Sentient Weapons speak like this :
             <event/>
         </choice>
     </event>
-
-<event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined.-->
+<!--
+<event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined.
     <preventQuest/>
 	<beaconType id="map_icon_transport" global="true" req="LOOT_COMPASS">
 		<color r="255" g="186" b="0" a="1"/>
@@ -320,17 +320,23 @@ Sentient Weapons speak like this :
     </choice>
     <choice>
         <text>Don't do anything rash.</text>
-        <event>
-            <text>The ship soon jumps out of the system, leaving you to watch the reflector panels orbiting the sun and ponder your options for destroying the Multiverse Flagship dispatched to subjugate this timeline for the Rebels' growing empire and war machine.</text>
-                <choice hidden="true">
-                <text>Do something aboard the ship.</text>
-                <event load="STORAGE_CHECK"/>
-            </choice>
+        	<event>
+            		<text>The ship soon jumps out of the system, leaving you to watch the reflector panels orbiting the sun and ponder your options for destroying the Multiverse Flagship dispatched to subjugate this timeline for the Rebels' growing empire and war machine.</text>
+                	<event>
+                		<choice hidden="true">
+                			<text>Do something aboard the ship.</text>
+                			<event load="STORAGE_CHECK"/>
+              			</choice>
+                </event>
+                	
+            	<event/>
         <choice hidden ="true"/>
         <text>Do nothing.</text>
         <event/>
     </choice>
 </event>
+
+-->
 
 <!-- Events to add: 
 
