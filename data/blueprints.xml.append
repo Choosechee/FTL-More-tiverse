@@ -507,4 +507,39 @@
 	<weaponArt>zx_bigone</weaponArt>
 	<iconImage>missile</iconImage>
 </weaponBlueprint>
+<weaponBlueprint name="ARTILLERY_REBEL_MISSILE_COPY">
+	<type>MISSILES</type>
+	<title>ZX_SW_ELITE_MISSILE_ARTILLERY</title>
+	<short>ZX_SW_ELITE_MISSILE_ARTILLERY</short>
+	<desc>[Base cooldown: 30] Fires a Giant Missile which does heavy damage and never misses.</desc>
+	<tooltip>Artillery: Fires an array of 3 missiles which do heavy damage and never miss.</tooltip>
+	<damage>8</damage>
+	<missiles>0</missiles>
+	<accuracyMod>100</accuracyMod>
+	<shots>1</shots>
+	<sp>10</sp>
+	<fireChance>6</fireChance>
+	<breachChance>10</breachChance>
+	<cooldown>30</cooldown>
+	<power>1</power>
+	<cost>80</cost>
+	<bp>7</bp>
+	<rarity>0</rarity>
+	<image>missile_heavy_3</image>
+	<launchSounds>
+		<sound>smallMissile1</sound>
+		<sound>smallMissile2</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>explosion_heavy</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+</weaponBlueprint>
 
