@@ -251,6 +251,13 @@ Sentient Weapons speak like this :
             <event/>
         </choice>
     </event>
+    <eventList name="STORELIST_ABANDONED_ZX_SENTIENTWEAPON">
+    	<!-- the events of SECTOR_ZX_SENTIENTWEAPON; until there are some of its own, those of STORELIST_ABANDONED -->
+    	<event load="STORELIST_ABANDONED"/>
+    </eventList>
+    <event name="ENTER_ZX_SW_SECTOR">
+        <text>enter (mephisto please write this)</text>
+    </event>
 <!--
 <event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined.
     <preventQuest/>

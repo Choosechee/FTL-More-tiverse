@@ -511,7 +511,7 @@
 	<type>MISSILES</type>
 	<title>ZX_SW_ELITE_MISSILE_ARTILLERY</title>
 	<short>ZX_SW_ELITE_MISSILE_ARTILLERY</short>
-	<desc>[Base cooldown: 30] Fires a Giant Missile which does heavy damage and never misses.</desc>
+	<desc>[Base cooldown: 50] Fires a Giant Missile which does heavy damage and never misses.</desc>
 	<tooltip>Artillery: Fires an array of 3 missiles which do heavy damage and never miss.</tooltip>
 	<damage>8</damage>
 	<missiles>0</missiles>
@@ -520,7 +520,7 @@
 	<sp>10</sp>
 	<fireChance>6</fireChance>
 	<breachChance>10</breachChance>
-	<cooldown>30</cooldown>
+	<cooldown>50</cooldown>
 	<power>1</power>
 	<cost>80</cost>
 	<bp>7</bp>
