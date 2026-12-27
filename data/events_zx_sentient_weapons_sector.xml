@@ -238,21 +238,48 @@ Sentient Weapons speak like this :
         <text>youre a bitch</text>
         <ship load="REMOTETOMB" hostile="true"/>
 </event>
+    <event name="ZX_PIRATE_SCARED">
+        <text>Upon entering the Beacon you are hailed by a Pirate. Their Ship seems to be in a very Damaged State, probably after a fight.</text>
+        <choice>
+            <text>Accept the Hail.</text>
+            <event>
+                <text>"Oh Thank Tuco, somebody normal!! </text> <!-- Scared of the Sentient Weapons since they are brutal against pirates, tells some horror story and you can either give him fuel or kill him -->
+            </event>
+        </choice>
+        <choice>
+            <text>You don't answer to Pirates.</text>
+            <event/>
+        </choice>
+    </event>
 
 
 
-<!-- Events to add: SWs trying to convert their weapons to mining gear in order to get FTL fuel from asteroids
+<!-- Events to add: 
+
+SWs trying to convert their weapons to mining gear in order to get FTL fuel from asteroids
+
 group of SWs forcing a fleeing autoship to hide near a star to charge FTL
+
 Engi elite attacking a planetside factory under construction by the SWs
+
 Sentient Weapon ship attacking player
+
 Engi Separatist attempting to join the SWs
+
 SW store w/offer to buy drones & missiles from player
+
 Rebel fighting a SW
+
 Vagabonds negotiating to buy a wrecked autoship from SWs
+
 SW hunting down pirates and looking for A55
-smuggler hiding from SW
+
+smuggler hiding from SW ( ZX_PIRATE_SCARED )
+
 WIP SW dyson swarm at a sun [transport], guarded by an elite and with high rep the player can buy the loot item
+
 SW research station orbiting a planet with equinoids
+
 SW construction facility guarded by an elite-->
 
 </FTL>
