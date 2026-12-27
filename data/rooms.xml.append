@@ -27,3 +27,17 @@
 	<computerGlow x="43" y="-3" dir="LEFT" />
 </roomLayout>
 
+
+<roomLayout name="engines_2">
+	<computerGlow x="5" y="53" dir="DOWN" />
+</roomLayout>
+<roomLayout name="pilot_5">
+	<computerGlow name="glow_pilot" x="54" y="9" dir="RIGHT" />
+</roomLayout>
+<roomLayout name="shields_2">
+	<computerGlow x="1" y="8" dir="LEFT" />
+</roomLayout>
+<roomLayout name="shields">
+	<computerGlow x="40" y="0" dir="UP" />
+</roomLayout>
+
