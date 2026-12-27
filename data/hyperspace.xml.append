@@ -162,4 +162,10 @@
     <mod-append:script>data/zx_scripts/zx_bigone.lua</mod-append:script>
 </mod:findLike>
 
-
+<variable name="rep_sw" op="set" val="0"/>
+<req name="SW_CREW_MORAL" type="all">
+	<name>zx_sentient_weapon_elite</name>
+	<req lvl="-999" max_lvl="0">
+		<name>rep_sw</name>
+	</req>
+</req>
