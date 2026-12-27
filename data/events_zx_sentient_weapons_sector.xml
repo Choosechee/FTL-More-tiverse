@@ -192,6 +192,12 @@ Sentient Weapons speak like this :
 </event>
 
 
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+																<!--TEST STUFF-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+
 <ship name="SENTIENT_WEAPON_ZX_GUARD_ELITE" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD_ELITE">
         <crew>
             <crewMember prop="0.8" type="zx_sentient_weapon_elite"/>
@@ -205,31 +211,6 @@ Sentient Weapons speak like this :
         <ship load="SENTIENT_WEAPON_ZX_GUARD_ELITE" hostile="true"/>
 </event>
 
-
-
-<ship name="SENTIENT_WEAPON_ZX_TRANSPORT" auto_blueprint="MU_ZX_SENTIENT_WEAPON_TRANSPORT">
-        <crew>
-            <crewMember prop="0.8" type="zx_sentient_weapon"/>
-            <crewMember prop="0.2" type="lanius"/>
-        </crew>
-        <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
-    </ship>
-
-<event name="TRANSPORT_TEST">
-        <ship load="SENTIENT_WEAPON_ZX_TRANSPORT" hostile="false"/>
-        <choice>
-            <text>Hand over your shit bitch</text>
-            <event>
-                <ship hostile="true"/>
-            </event>           
-        </choice>
-       <choice>
-           <text>Im a pussy imma flee</text>
-           <event/>
-       </choice>
-</event>
-
-
 <ship name="REMOTETOMB" auto_blueprint="MU_PIRATE_SLUG_REMOTETOMB">
         <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
     </ship>
@@ -238,7 +219,23 @@ Sentient Weapons speak like this :
         <text>youre a bitch</text>
         <ship load="REMOTETOMB" hostile="true"/>
 </event>
-    <event name="ZX_PIRATE_SCARED">
+    
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+    
+    <eventList name="STORELIST_ABANDONED_ZX_SENTIENTWEAPON">
+    	<!-- the events of SECTOR_ZX_SENTIENTWEAPON; until there are some of its own, those of STORELIST_ABANDONED -->
+    	<event load="STORELIST_ABANDONED"/>
+ 	</eventList>
+ 	
+ 	<event name="ENTER_ZX_SW_SECTOR">
+        <text>enter (mephisto please write this)</text>
+    </event>
+
+ 	
+ 	<event name="ZX_PIRATE_SCARED">
         <text>Upon entering the Beacon you are hailed by a Pirate. Their Ship seems to be in a very Damaged State, probably after a fight.</text>
         <choice>
             <text>Accept the Hail.</text>
@@ -251,15 +248,23 @@ Sentient Weapons speak like this :
             <event/>
         </choice>
     </event>
-    <eventList name="STORELIST_ABANDONED_ZX_SENTIENTWEAPON">
-    	<!-- the events of SECTOR_ZX_SENTIENTWEAPON; until there are some of its own, those of STORELIST_ABANDONED -->
-    	<event load="STORELIST_ABANDONED"/>
-    </eventList>
-    <event name="ENTER_ZX_SW_SECTOR">
-        <text>enter (mephisto please write this)</text>
-    </event>
-<!--
-<event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined.
+ 	
+    
+<ship name="SENTIENT_WEAPON_ZX_TRANSPORT" auto_blueprint="MU_ZX_SENTIENT_WEAPON_TRANSPORT">
+        <crew>
+            <crewMember prop="0.8" type="zx_sentient_weapon"/>
+            <crewMember prop="0.2" type="lanius"/>
+        </crew>
+        <destroyed load="SENTIENT_WEAPON_ZX_TRANSPORT_DESTROY"/>
+    </ship>
+
+<event name="SENTIENT_WEAPON_ZX_TRANSPORT_DESTROY" unique="true">
+    <text>Luckily, the cargo of the transport was designed to survive critical hull failure. Aboard is the special tech you expected, which you bring back to your ship.</text>
+    <autoReward level="MED">standard_no_item</autoReward>
+    <item name="LIST_LOOT_ZX_SENTIENT_WEAPONS"/>
+</event>
+
+<event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined. -->
     <preventQuest/>
 	<beaconType id="map_icon_transport" global="true" req="LOOT_COMPASS">
 		<color r="255" g="186" b="0" a="1"/>
@@ -289,12 +294,13 @@ Sentient Weapons speak like this :
 				<text>Buy the cargo.</text>
 				<event>
 					<text>The transaction is done. With the looks of it, this piece of equipment might prove useful.</text>
-					<item name="LIST_LOOT_SW"/>
+					<item name="LIST_LOOT_ZX_SENTIENT_WEAPONS"/>
 					<item_modify>
 						<item type="scrap" min="-85" max="-70"/>
 					</item_modify>
 					<choice>
 						<text>Continue...</text>
+						<event/>
 					</choice>
 				</event>
 			</choice>
