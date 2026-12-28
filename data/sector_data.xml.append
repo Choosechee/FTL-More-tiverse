@@ -2,6 +2,7 @@
 	<nameList>
 		<name>Sentient Space</name>
 		<name>Sentient Outpost</name>
+		<name>Sentient Outskirts</name>
 	</nameList>
 	<trackList>
 	</trackList>
@@ -27,3 +28,37 @@
 	<event name="PIRACY_LIST" min="1" max="2"/>
 	<event name="FILLER_LIST" min="5" max="5"/>
 </sectorDescription>
+<mod:findName type="sectorType" name="NEUTRAL">
+	<mod-append:sector>SECTOR_ZX_SENTIENTWEAPON</mod-append:sector>
+</mod:findName>
+<mod:findName type="sectorType" name="SECTOR_LIST_NEUTRAL">
+	<mod-append:sector>SECTOR_ZX_SENTIENTWEAPON</mod-append:sector>
+</mod:findName>
+
+<eventList name="STORELIST_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+<eventList name="ITEMS_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="NEUTRAL_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="DISTRESS_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="QUEST_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="HOSTILE_ZX_SENTIENTWEAPON">
+	
+</eventList>
