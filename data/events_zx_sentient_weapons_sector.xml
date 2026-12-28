@@ -92,6 +92,40 @@ Sentient Weapons speak like this :
 
 
 
+
+
+
+
+
+
+<textList name="TEXT_START_SENTIENT_WEAPONS">
+    <text>You have arrived in Sentient Weapon space.</text>
+    <text>You have arrived in Sentient Weapon space.</text> <!-- Mephisto Please add some stuff here -->
+    <text>You have arrived in Sentient Weapon space.</text>
+</textList>
+
+<event name="START_SENTIENT_WEAPON">
+    <!-- <metaVariable name="juke_harmony" op="set" val="1"/>  Somebody Please change this to something uselful idk-->
+    <preventQuest/>
+    <beaconType id="map_icon_start" global="false">
+        <color r="46" g="252" b="51" a="1"/>
+    </beaconType>
+    <customFleet right="false" firing="true" autoDarkening="true">CUSTOM_FLEET_SENTIENT_WEAPONS</customFleet>
+    <text load="TEXT_START_SENTIENT_WEAPONS"/>
+    <changeBackground>BACK_SECTOR_ZX_SENTIENT_WEAPONS</changeBackground>
+    <img back="BACK_SECTOR_ZX_SENTIENT_WEAPONS" planet="NONE"/>
+    <playSound>lightspeed</playSound>
+    <ship load="SENTIENT_WEAPON_ZX_GUARD" hostile="false"/>
+    <choice hidden="true" req="rep_sw" lvl="-999" max_lvl="1" max_group="0" blue="false">
+        <text>Continue...</text>
+        <event load="zx_sentient_weapon_guard"/>
+    </choice>
+    <!-- <choice hidden="true" req="rep_comb_engi" lvl="2" max_lvl="999" max_group="0" blue="false"> <!-- Somebody Please add criminal event 
+        <text>Continue...</text>
+        <event load="GUARD_ENGI_CRIMINAL"/>
+    </choice> --> 
+</event>
+
 <ship name="SENTIENT_WEAPON_ZX_GUARD" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD">
         <crew>
             <crewMember prop="0.8" type="zx_sentient_weapon"/>
@@ -132,7 +166,6 @@ Sentient Weapons speak like this :
 
 <event name="zx_sentient_weapon_guard">
 	<text>This Sector is protected by a Sentient Weapon Guard. The Sentient Weapons usuallly don't have Passerbys so they keep their Awareness High in any Case.</text> <!--Mephisto's Suggested Rewrite: As an extremely new faction in the galactic political landscape with few to no diplomatic connections yet, the Sentient Weapons seldom recieve tourists or friendly visitors and frequently must defend their recently claimed sectors from pirate and Rebel incursions along with occasional Engi strike forces. As such, your ship recieves no welome hail and you can expect to be treated with suspicion here- but despite common fears about vengeful AIs, they do not seem particularly antagonistic to organic life.-->
-	<ship load="SENTIENT_WEAPON_ZX_GUARD" hostile="false"/>
 	<choice>
 		<text>Ignore the guard.</text>
 		<event>
@@ -151,10 +184,6 @@ Sentient Weapons speak like this :
 		<text>Request Support.</text>
 		<event>
 			<text>The Sentient Weapon Guard seems hesitant about giving you anything.</text>
-			<choice>
-				<text>Change your Mind and do something aboard the Ship.</text>
-				<event load="STORAGE_CHECK"/>
-			</choice>
 			<choice hidden="true">
 				<text>Explain you need it to hunt down Auto Ships.</text>
 				<event load="ZX_SW_GUARD_SCRAP_REQUEST"/>
@@ -176,6 +205,10 @@ Sentient Weapons speak like this :
 			<choice req="human_technician">
 				<text>&quot;I request Support for the Betterment of your Robot Kind&quot;</text>
 				<event load="ZX_SW_GUARD_TECHNICIAN"/>
+			</choice>
+			<choice>
+				<text>Change your Mind and do something aboard the Ship.</text>
+				<event load="STORAGE_CHECK"/>
 			</choice>
 		</event>
 	</choice>
@@ -229,12 +262,7 @@ Sentient Weapons speak like this :
     	<!-- the events of SECTOR_ZX_SENTIENTWEAPON; until there are some of its own, those of STORELIST_ABANDONED -->
     	<event load="STORELIST_ABANDONED"/>
  	</eventList>
- 	
- 	<event name="ENTER_ZX_SW_SECTOR">
-        <text>enter (mephisto please write this)</text>
-    </event>
-
- 	
+	
  	<event name="ZX_PIRATE_SCARED">
         <text>Upon entering the Beacon you are hailed by a Pirate. Their Ship seems to be in a very Damaged State, probably after a fight.</text>
         <choice>
@@ -264,7 +292,7 @@ Sentient Weapons speak like this :
     <item name="LIST_LOOT_ZX_SENTIENT_WEAPONS"/>
 </event>
 
-<event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined. -->
+<!-- <event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined. 
     <preventQuest/>
 	<beaconType id="map_icon_transport" global="true" req="LOOT_COMPASS">
 		<color r="255" g="186" b="0" a="1"/>
@@ -340,9 +368,9 @@ Sentient Weapons speak like this :
                 			<text>Do something aboard the ship.</text>
                 			<event load="STORAGE_CHECK"/>
               			</choice>
-                </event>
+            </event>
                 	
-            	<event/>
+            	
         <choice hidden ="true"/>
         <text>Do nothing.</text>
         <event/>

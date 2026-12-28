@@ -200,3 +200,26 @@
 <mod:findLike type="music">
 	
 </mod:findLike>
+    
+<events>	
+	<fleetDef name="CUSTOM_FLEET_SENTIENT_WEAPONS">
+		<ship layer="0">ZX_SW_FLEET_1_SMALL</ship>
+		<ship layer="0">ZX_SW_FLEET_2_SMALL</ship>
+		<ship layer="0">ZX_SW_FLEET_3_SMALL</ship>
+		<ship layer="1">ZX_SW_FLEET_1_MED</ship>
+		<ship layer="1">ZX_SW_FLEET_2_MED</ship>
+		<ship layer="1">ZX_SW_FLEET_3_MED</ship>
+		<ship layer="2">ZX_SW_FLEET_1_LARGE</ship>
+		<ship layer="2">ZX_SW_FLEET_2_LARGE</ship>
+		<ship layer="2">ZX_SW_FLEET_3_LARGE</ship>
+		<bigShip>ZX_SW_FLEET_1_LARGE</bigShip>
+		<numShips layer="2">5</numShips>
+		<numShips layer="1">6</numShips>
+		<numShips layer="0">7</numShips>
+	</fleetDef>
+</events>    
+
+
+
+
+

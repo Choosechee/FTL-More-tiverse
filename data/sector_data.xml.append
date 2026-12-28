@@ -11,7 +11,7 @@
 		<blueprint name="zx_sentient_weapon" rarity="4"/>
 		<blueprint name="zx_sentient_weapon_elite" rarity="3"/>
 	</rarityList>
-	<startEvent>ENTER_ZX_SW_SECTOR</startEvent>
+	<startEvent>START_SENTIENT_WEAPON</startEvent>
 	<removeFirstBeaconNebula/>
 	<exitBeacon event="FINISH_BEACON" nebulaEvent="FINISH_BEACON_NEBULA" rebelEvent="FINISH_BEACON_FLEET_ELITE"/>
 	<rebelBeacon event="FLEET_THREAT_MEDIUM" nebulaEvent="NEBULA_LIGHT_FLEET_THREAT_MEDIUM"/>
