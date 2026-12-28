@@ -1,0 +1,6 @@
+<mod:findName type ="event" name="ATLAS_MENU">
+	<mod-append:choice hidden="true" req="SEC SECTOR_ZX_SENTIENTWEAPON" blue = "false">
+	<text>Proceed to the Sentient Weapon Sector</text>
+	<event load="SENTIENT_WEAPONS_WARP"/>
+	</mod-append:choice>
+</mod:findName>

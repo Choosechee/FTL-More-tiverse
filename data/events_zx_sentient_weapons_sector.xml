@@ -85,9 +85,6 @@ Sentient Weapons speak like this :
             <event/>
         </choice>
     </event>
-    <event name="ENTER_ZX_SENTIENT_WEAPONS">
-        <text>Somethiong</text>
-    </event>
 
 
 
@@ -96,7 +93,26 @@ Sentient Weapons speak like this :
 
 
 
+<event name="ENTER_ZX_SENTIENT_WEAPONS">
+    <text load="TEXT_LIGHTSPEED"/>
+    <img back="BACKGROUND_LIGHTSPEED" planet="NONE"/>
+    <choice hidden="true">
+        <text>Continue...</text>
+        <event load="LOAD_ATLAS_MARKER"/>
+    </choice>
+</event>
 
+<event name="SENTIENT_WEAPONS_WARP">
+    <text id="atlas_sentient_weapons_generic"/>
+    <choice hidden="true">
+        <text>Exit hyperspeed.</text>
+        <event load="START_SENTIENT_WEAPONS"/>
+    </choice>
+    <choice hidden="true" req="COORDS" blue="false">
+        <text>Reroute.</text>
+        <event load="REROUTE_MENU"/>
+    </choice>
+</event>
 
 <textList name="TEXT_START_SENTIENT_WEAPONS">
     <text>You have arrived in Sentient Weapon space.</text>
@@ -104,7 +120,7 @@ Sentient Weapons speak like this :
     <text>You have arrived in Sentient Weapon space.</text>
 </textList>
 
-<event name="START_SENTIENT_WEAPON">
+<event name="START_SENTIENT_WEAPONS">
     <!-- <metaVariable name="juke_harmony" op="set" val="1"/>  Somebody Please change this to something uselful idk-->
     <preventQuest/>
     <beaconType id="map_icon_start" global="false">
@@ -291,6 +307,13 @@ Sentient Weapons speak like this :
     <autoReward level="MED">standard_no_item</autoReward>
     <item name="LIST_LOOT_ZX_SENTIENT_WEAPONS"/>
 </event>
+    <event name="zx_test">
+        <text>zzz</text>
+        <choice>
+            <text>Continue...</text>
+            <event/>
+        </choice>
+    </event>
 
 <!-- <event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined. 
     <preventQuest/>
