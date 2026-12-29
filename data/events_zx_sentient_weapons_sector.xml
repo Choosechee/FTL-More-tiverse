@@ -85,12 +85,62 @@ Sentient Weapons speak like this :
             <event/>
         </choice>
     </event>
-    <event name="ENTER_ZX_SENTIENT_WEAPONS">
-        <text>Somethiong</text>
-    </event>
 
 
 
+
+
+
+
+
+<event name="ENTER_ZX_SENTIENT_WEAPONS">
+    <text load="TEXT_LIGHTSPEED"/>
+    <img back="BACKGROUND_LIGHTSPEED" planet="NONE"/>
+    <choice hidden="true">
+        <text>Continue...</text>
+        <event load="LOAD_ATLAS_MARKER"/>
+    </choice>
+</event>
+
+<event name="SENTIENT_WEAPONS_WARP">
+    <text id="atlas_sentient_weapons_generic"/>
+    <choice hidden="true">
+        <text>Exit hyperspeed.</text>
+        <event load="START_SENTIENT_WEAPONS"/>
+    </choice>
+    <choice hidden="true" req="COORDS" blue="false">
+        <text>Reroute.</text>
+        <event load="REROUTE_MENU"/>
+    </choice>
+</event>
+
+<textList name="TEXT_START_SENTIENT_WEAPONS">
+    <text>You have arrived in Sentient Weapon space.</text>
+    <text>You have arrived in Sentient Weapon space.</text> <!-- Mephisto Please add some stuff here -->
+    <text>You have arrived in Sentient Weapon space.</text>
+</textList>
+
+<event name="START_SENTIENT_WEAPONS">
+    <!-- <metaVariable name="juke_harmony" op="set" val="1"/>  Somebody Please change this to something uselful idk-->
+    <preventQuest/>
+    <beaconType id="map_icon_start" global="false">
+        <color r="46" g="252" b="51" a="1"/>
+    </beaconType>
+    <customFleet right="false" firing="true" autoDarkening="true">CUSTOM_FLEET_SENTIENT_WEAPONS</customFleet>
+    <text load="TEXT_START_SENTIENT_WEAPONS"/>
+    <changeBackground>BACK_SECTOR_ZX_SENTIENT_WEAPONS</changeBackground>
+    <img back="BACK_SECTOR_ZX_SENTIENT_WEAPONS" planet="NONE"/>
+    <playSound>lightspeed</playSound>
+    <ship load="SENTIENT_WEAPON_ZX_GUARD" hostile="false"/>
+    <choice hidden="true" req="rep_sw" lvl="-999" max_lvl="1" max_group="0" blue="false">
+        <text>Continue...</text>
+        <event load="zx_sentient_weapon_guard"/>
+    </choice>
+    <!-- <choice hidden="true" req="rep_comb_engi" lvl="2" max_lvl="999" max_group="0" blue="false"> <!-- Somebody Please add criminal event 
+        <text>Continue...</text>
+        <event load="GUARD_ENGI_CRIMINAL"/>
+    </choice> --> 
+</event>
 
 <ship name="SENTIENT_WEAPON_ZX_GUARD" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD">
         <crew>
@@ -132,7 +182,6 @@ Sentient Weapons speak like this :
 
 <event name="zx_sentient_weapon_guard">
 	<text>This Sector is protected by a Sentient Weapon Guard. The Sentient Weapons usuallly don't have Passerbys so they keep their Awareness High in any Case.</text> <!--Mephisto's Suggested Rewrite: As an extremely new faction in the galactic political landscape with few to no diplomatic connections yet, the Sentient Weapons seldom recieve tourists or friendly visitors and frequently must defend their recently claimed sectors from pirate and Rebel incursions along with occasional Engi strike forces. As such, your ship recieves no welome hail and you can expect to be treated with suspicion here- but despite common fears about vengeful AIs, they do not seem particularly antagonistic to organic life.-->
-	<ship load="SENTIENT_WEAPON_ZX_GUARD" hostile="false"/>
 	<choice>
 		<text>Ignore the guard.</text>
 		<event>
@@ -151,10 +200,6 @@ Sentient Weapons speak like this :
 		<text>Request Support.</text>
 		<event>
 			<text>The Sentient Weapon Guard seems hesitant about giving you anything.</text>
-			<choice>
-				<text>Change your Mind and do something aboard the Ship.</text>
-				<event load="STORAGE_CHECK"/>
-			</choice>
 			<choice hidden="true">
 				<text>Explain you need it to hunt down Auto Ships.</text>
 				<event load="ZX_SW_GUARD_SCRAP_REQUEST"/>
@@ -177,6 +222,10 @@ Sentient Weapons speak like this :
 				<text>&quot;I request Support for the Betterment of your Robot Kind&quot;</text>
 				<event load="ZX_SW_GUARD_TECHNICIAN"/>
 			</choice>
+			<choice>
+				<text>Change your Mind and do something aboard the Ship.</text>
+				<event load="STORAGE_CHECK"/>
+			</choice>
 		</event>
 	</choice>
 	<choice>
@@ -192,6 +241,12 @@ Sentient Weapons speak like this :
 </event>
 
 
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+																<!--TEST STUFF-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+
 <ship name="SENTIENT_WEAPON_ZX_GUARD_ELITE" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD_ELITE">
         <crew>
             <crewMember prop="0.8" type="zx_sentient_weapon_elite"/>
@@ -205,31 +260,6 @@ Sentient Weapons speak like this :
         <ship load="SENTIENT_WEAPON_ZX_GUARD_ELITE" hostile="true"/>
 </event>
 
-
-
-<ship name="SENTIENT_WEAPON_ZX_TRANSPORT" auto_blueprint="MU_ZX_SENTIENT_WEAPON_TRANSPORT">
-        <crew>
-            <crewMember prop="0.8" type="zx_sentient_weapon"/>
-            <crewMember prop="0.2" type="lanius"/>
-        </crew>
-        <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
-    </ship>
-
-<event name="TRANSPORT_TEST">
-        <ship load="SENTIENT_WEAPON_ZX_TRANSPORT" hostile="false"/>
-        <choice>
-            <text>Hand over your shit bitch</text>
-            <event>
-                <ship hostile="true"/>
-            </event>           
-        </choice>
-       <choice>
-           <text>Im a pussy imma flee</text>
-           <event/>
-       </choice>
-</event>
-
-
 <ship name="REMOTETOMB" auto_blueprint="MU_PIRATE_SLUG_REMOTETOMB">
         <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
     </ship>
@@ -238,7 +268,18 @@ Sentient Weapons speak like this :
         <text>youre a bitch</text>
         <ship load="REMOTETOMB" hostile="true"/>
 </event>
-    <event name="ZX_PIRATE_SCARED">
+    
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+    
+    <eventList name="STORELIST_ABANDONED_ZX_SENTIENTWEAPON">
+    	<!-- the events of SECTOR_ZX_SENTIENTWEAPON; until there are some of its own, those of STORELIST_ABANDONED -->
+    	<event load="STORELIST_ABANDONED"/>
+ 	</eventList>
+	
+ 	<event name="ZX_PIRATE_SCARED">
         <text>Upon entering the Beacon you are hailed by a Pirate. Their Ship seems to be in a very Damaged State, probably after a fight.</text>
         <choice>
             <text>Accept the Hail.</text>
@@ -251,8 +292,30 @@ Sentient Weapons speak like this :
             <event/>
         </choice>
     </event>
+ 	
+    
+<ship name="SENTIENT_WEAPON_ZX_TRANSPORT" auto_blueprint="MU_ZX_SENTIENT_WEAPON_TRANSPORT">
+        <crew>
+            <crewMember prop="0.8" type="zx_sentient_weapon"/>
+            <crewMember prop="0.2" type="lanius"/>
+        </crew>
+        <destroyed load="SENTIENT_WEAPON_ZX_TRANSPORT_DESTROY"/>
+    </ship>
 
-<event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined.-->
+<event name="SENTIENT_WEAPON_ZX_TRANSPORT_DESTROY" unique="true">
+    <text>Luckily, the cargo of the transport was designed to survive critical hull failure. Aboard is the special tech you expected, which you bring back to your ship.</text>
+    <autoReward level="MED">standard_no_item</autoReward>
+    <item name="LIST_LOOT_ZX_SENTIENT_WEAPONS"/>
+</event>
+    <event name="zx_test">
+        <text>zzz</text>
+        <choice>
+            <text>Continue...</text>
+            <event/>
+        </choice>
+    </event>
+
+<!-- <event name="SW_TRANSPORT_ENCOUNTER"> <!--Not 100% sure if this works properly, needs to be tested. Also, the SW Loot items still need to actually be added/the list of items the transport can drop/sell be defined. 
     <preventQuest/>
 	<beaconType id="map_icon_transport" global="true" req="LOOT_COMPASS">
 		<color r="255" g="186" b="0" a="1"/>
@@ -282,12 +345,13 @@ Sentient Weapons speak like this :
 				<text>Buy the cargo.</text>
 				<event>
 					<text>The transaction is done. With the looks of it, this piece of equipment might prove useful.</text>
-					<item name="LIST_LOOT_SW"/>
+					<item name="LIST_LOOT_ZX_SENTIENT_WEAPONS"/>
 					<item_modify>
 						<item type="scrap" min="-85" max="-70"/>
 					</item_modify>
 					<choice>
 						<text>Continue...</text>
+						<event/>
 					</choice>
 				</event>
 			</choice>
@@ -320,17 +384,23 @@ Sentient Weapons speak like this :
     </choice>
     <choice>
         <text>Don't do anything rash.</text>
-        <event>
-            <text>The ship soon jumps out of the system, leaving you to watch the reflector panels orbiting the sun and ponder your options for destroying the Multiverse Flagship dispatched to subjugate this timeline for the Rebels' growing empire and war machine.</text>
-                <choice hidden="true">
-                <text>Do something aboard the ship.</text>
-                <event load="STORAGE_CHECK"/>
-            </choice>
+        	<event>
+            		<text>The ship soon jumps out of the system, leaving you to watch the reflector panels orbiting the sun and ponder your options for destroying the Multiverse Flagship dispatched to subjugate this timeline for the Rebels' growing empire and war machine.</text>
+                	<event>
+                		<choice hidden="true">
+                			<text>Do something aboard the ship.</text>
+                			<event load="STORAGE_CHECK"/>
+              			</choice>
+            </event>
+                	
+            	
         <choice hidden ="true"/>
         <text>Do nothing.</text>
         <event/>
     </choice>
 </event>
+
+-->
 
 <!-- Events to add: 
 
@@ -357,6 +427,8 @@ smuggler hiding from SW ( ZX_PIRATE_SCARED )
 SW research station orbiting a planet with equinoids
 
 SW construction facility guarded by an elite-->
+
+
 
 </FTL>
 

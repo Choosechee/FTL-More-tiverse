@@ -511,7 +511,7 @@
 	<type>MISSILES</type>
 	<title>ZX_SW_ELITE_MISSILE_ARTILLERY</title>
 	<short>ZX_SW_ELITE_MISSILE_ARTILLERY</short>
-	<desc>[Base cooldown: 30] Fires a Giant Missile which does heavy damage and never misses.</desc>
+	<desc>[Base cooldown: 50] Fires a Giant Missile which does heavy damage and never misses.</desc>
 	<tooltip>Artillery: Fires an array of 3 missiles which do heavy damage and never miss.</tooltip>
 	<damage>8</damage>
 	<missiles>0</missiles>
@@ -520,7 +520,7 @@
 	<sp>10</sp>
 	<fireChance>6</fireChance>
 	<breachChance>10</breachChance>
-	<cooldown>30</cooldown>
+	<cooldown>50</cooldown>
 	<power>1</power>
 	<cost>80</cost>
 	<bp>7</bp>
@@ -542,4 +542,82 @@
 		<sound>miss</sound>
 	</missSounds>
 </weaponBlueprint>
+
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE" layout="mup_zxsentientweaponelite_a" img="mup_zxsentientweaponelite_a">
+	<class>Annihilator Cruiser</class>
+	<name>The Apex</name>
+	<desc>The Annihilator Cruiser is an advanced vessel capable of dealing with even the strongest foes thanks to its powerful artillery and its elite crew.</desc>
+	<systemList>
+		<artillery power="1" room="1" start="true" weapon="ARTILLERY_REBEL_MISSILE_COPY" img="room_artillery" />
+		<battery power="1" room="21" start="false" img="room_battery_5" />
+		<cloaking power="1" room="15" start="false" img="room_cloaking_4" />
+		<clonebay power="1" room="6" start="false">
+			<slot>
+				<number>0</number>
+			</slot>
+		</clonebay>
+		<doors power="1" room="10" start="false" img="room_doors_10">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</doors>
+		<drones power="2" max="8" room="7" start="true" img="room_drones_20" />
+		<engines power="2" room="9" start="true" img="room_engines_2">
+			<slot>
+				<direction>down</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="1" room="20" start="true" img="room_hacking_8" />
+		<medbay power="1" room="6" start="true" img="room_medbay_4">
+			<slot>
+				<number>0</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="5" start="false" img="room_mind_12" />
+		<oxygen power="1" room="8" start="false" img="room_oxygen_3" />
+		<pilot power="1" room="0" start="true" img="room_pilot_5">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="17" start="true" img="room_sensors">
+			<slot>
+				<direction>down</direction>
+				<number>1</number>
+			</slot>
+		</sensors>
+		<shields power="2" max="8" room="14" start="true" img="room_shields_2">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</shields>
+		<teleporter power="1" room="19" start="true" />
+		<temporal power="1" room="4" start="false" img="room_temporal_4" />
+		<weapons power="2" room="13" start="false" img="room_shields">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>3</weaponSlots>
+	<droneSlots>3</droneSlots>
+	<weaponList missiles="5" count="3" />
+	<droneList drones="12" count="3">
+		<drone name="COMBAT_CONSERVATIVE_LASER" />
+		<drone name="ASSAULT_PIERCE" />
+	</droneList>
+	<health amount="30" />
+	<maxPower amount="8" />
+	<crewCount amount="1" class="zx_sentient_weapon_elite" />
+	<crewCount amount="1" class="zx_sentient_weapon_elite" />
+	<crewCount amount="1" class="zx_sentient_weapon_elite" />
+	<crewCount amount="1" class="lanius_welder" />
+	<aug name="EX_DRONE_SPEED" />
+	<aug name="EX_ZOLTAN_BYPASS" />
+</shipBlueprint>
 

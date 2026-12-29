@@ -219,4 +219,19 @@
 
 </FTL>
 
+<blueprintList name="LIST_CREW_ZX_SENTIENT_WEAPONS">
+	<name>zx_sentient_weapon</name>
+	<name>zx_sentient_weapon_elite</name>
+</blueprintList>
 
+<blueprintList name="LIST_CREW_ZX_SENTIENT_WEAPONS_ALLIED">
+	<name>zx_sentient_weapon</name>
+	<name>zx_sentient_weapon_elite</name>
+	<name>lanius</name>
+	<name>lanius_welder</name>
+</blueprintList>
+
+<blueprintList name="LIST_LOOT_ZX_SENTIENT_WEAPONS">
+	<name>ZX_SENTIENT_WEAPON_LOOT_MISSILE_3</name>
+	<name>ZX_SW_MINE_DRONE</name>
+</blueprintList>

@@ -1,1 +1,64 @@
+<sectorDescription name="SECTOR_ZX_SENTIENTWEAPON" unique="false">
+	<nameList>
+		<name>Sentient Space</name>
+		<name>Sentient Outpost</name>
+		<name>Sentient Outskirts</name>
+	</nameList>
+	<trackList>
+	</trackList>
+	<rarityList>
+		<blueprint name="lanius" rarity="4"/>
+		<blueprint name="lanius_welder" rarity="3"/>
+		<blueprint name="zx_sentient_weapon" rarity="4"/>
+		<blueprint name="zx_sentient_weapon_elite" rarity="3"/>
+	</rarityList>
+	<startEvent>ENTER_ZX_SENTIENT_WEAPONS</startEvent>
+	<removeFirstBeaconNebula/>
+	<exitBeacon event="FINISH_BEACON" nebulaEvent="FINISH_BEACON_NEBULA" rebelEvent="FINISH_BEACON_FLEET_ELITE"/>
+	<rebelBeacon event="FLEET_THREAT_MEDIUM" nebulaEvent="NEBULA_LIGHT_FLEET_THREAT_MEDIUM"/>
+	<priorityEvent name="ANOMALY_SPAWNER" min="1" max="1" priority="1" req="ANOMALY_SPAWN_CHECK" lvl="1"/>
+	<event name="MV_TRAVELER" min="1" max="1"/>
+	<event name="SYLVAN_CHANCE" min="0" max="1"/>
+	<event name="STORELIST_ZX_SENTIENTWEAPON" min="2" max="2"/>
+	<event name="ITEMS_ZX_SENTIENTWEAPON" min="3" max="4"/>
+	<event name="NEUTRAL_ZX_SENTIENTWEAPON" min="4" max="5"/>
+	<event name="DISTRESS_ZX_SENTIENTWEAPON" min="2" max="3"/>
+	<event name="QUEST_ZX_SENTIENTWEAPON" min="1" max="1"/>
+	<event name="HOSTILE_ZX_SENTIENTWEAPON" min="3" max="7"/>
+	<event name="PIRACY_LIST" min="1" max="2"/>
+	<event name="FILLER_LIST" min="5" max="5"/>
+</sectorDescription>
+<mod:findName type="sectorType" name="NEUTRAL">
+	<mod-append:sector>SECTOR_ZX_SENTIENTWEAPON</mod-append:sector>
+</mod:findName>
+<mod:findName type="sectorType" name="SECTOR_LIST_NEUTRAL">
+	<mod-append:sector>SECTOR_ZX_SENTIENTWEAPON</mod-append:sector>
+</mod:findName>
 
+<eventList name="STORELIST_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+<eventList name="ITEMS_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="NEUTRAL_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="DISTRESS_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="QUEST_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="HOSTILE_ZX_SENTIENTWEAPON">
+	
+</eventList>
