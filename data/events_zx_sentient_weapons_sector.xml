@@ -240,6 +240,33 @@ Sentient Weapons speak like this :
 	</choice>
 </event>
 
+<eventList name="STORELIST_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+<eventList name="ITEMS_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="NEUTRAL_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="DISTRESS_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="QUEST_ZX_SENTIENTWEAPON">
+	
+</eventList>
+
+
+<eventList name="HOSTILE_ZX_SENTIENTWEAPON">
+	
+</eventList>
 
 <!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
 <!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
