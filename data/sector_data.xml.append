@@ -5,6 +5,7 @@
 		<name>Sentient Outskirts</name>
 	</nameList>
 	<trackList>
+		<track>more_pinnacle</track>
 	</trackList>
 	<rarityList>
 		<blueprint name="lanius" rarity="4"/>

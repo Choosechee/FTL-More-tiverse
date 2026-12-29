@@ -240,32 +240,40 @@ Sentient Weapons speak like this :
 	</choice>
 </event>
 
+<event name="ZX_SENTIENTWEAPON_PLACEHOLDER" unique="false">
+    <text>PLACEHOLDER EVENT. REPLACE THIS</text>
+    <choice>
+        <text>Continue...</text>
+        <event/>
+    </choice>
+</event>
+
 <eventList name="STORELIST_ZX_SENTIENTWEAPON">
-	
+    <event load="ZX_SENTIENTWEAPON_PLACEHOLDER"/>
 </eventList>
 
 <eventList name="ITEMS_ZX_SENTIENTWEAPON">
-	
+	<event load="ZX_SENTIENTWEAPON_PLACEHOLDER"/>
 </eventList>
 
 
 <eventList name="NEUTRAL_ZX_SENTIENTWEAPON">
-	
+	<event load="ZX_SENTIENTWEAPON_PLACEHOLDER"/>
 </eventList>
 
 
 <eventList name="DISTRESS_ZX_SENTIENTWEAPON">
-	
+	<event load="ZX_SENTIENTWEAPON_PLACEHOLDER"/>
 </eventList>
 
 
 <eventList name="QUEST_ZX_SENTIENTWEAPON">
-	
+	<event load="ZX_SENTIENTWEAPON_PLACEHOLDER"/>
 </eventList>
 
 
 <eventList name="HOSTILE_ZX_SENTIENTWEAPON">
-	
+	<event load="ZX_SENTIENTWEAPON_PLACEHOLDER"/>
 </eventList>
 
 <!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
