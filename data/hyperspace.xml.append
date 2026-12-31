@@ -190,7 +190,7 @@
         <mod-append:empty/>
         <mod-append:empty/>
         <mod-append:empty/>
-        <mod-append:empty/>
+        <mod-append:ship>PLAYER_SHIP_ZX_PINNACLE</mod-append:ship>
         <!-- -->
         <mod-append:ship>PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE</mod-append:ship>
         <mod-append:empty/>
@@ -217,9 +217,48 @@
 		<numShips layer="1">6</numShips>
 		<numShips layer="0">7</numShips>
 	</fleetDef>
-</events>    
+</events>
+<!-- Advanced Cloaking Upgrades: an augment (made by Neutrino) -->
+<mod:findLike type="augments">
+	<mod-append:aug name="ADVANCED_CLOAKING_UPGRADES">
+		<function name="UPG_CLOAK_FIRE"/>
+		<locked/>
+	</mod-append:aug>
+</mod:findLike>
+<mod:findLike type="scripts">
+	<mod-append:script>data/zx_scripts/advanced_cloaking_upgrades.lua</mod-append:script>
+</mod:findLike>    
 
 
 
 
+
+
+<mod:findLike type="ships" limit="1">
+	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_PINNACLE">
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<crewLimit>8</crewLimit>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+</mod:findLike>
+
+<mod:findLike type="ships" limit="1">
+	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_PINNACLE_2">
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<crewLimit>8</crewLimit>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+</mod:findLike>
+
+
+<mod:findLike type="ships" limit="1">
+	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_PINNACLE_3">
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<crewLimit>8</crewLimit>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+</mod:findLike>
 

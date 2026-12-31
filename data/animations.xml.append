@@ -422,3 +422,10 @@
 	<desc length="1" x="0" y="0"/>
 	<time>1.0</time>
 </anim>
+
+<animSheet name="mup_pinnacle_thruster" w="280" h="57" fw="70" fh="57">thrusters/mup_pinnacle_thruster.png</animSheet>
+<anim name="mup_pinnacle_thruster">
+	<sheet>mup_pinnacle_thruster</sheet>
+	<desc length="4" x="0" y="0"/>
+	<time>1.0</time>
+</anim>

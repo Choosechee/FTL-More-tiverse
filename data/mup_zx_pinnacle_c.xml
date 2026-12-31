@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Copyright (c) 2012 by Subset Games. All rights reserved.-->
+<img x="-93" y="-45" w="597" h="372" />
+<offsets>
+	<floor x="87" y="39" />
+	<cloak x="0" y="0" />
+</offsets>
+<weaponMounts>
+	<mount x="493" y="74" rotate="true" mirror="true" gib="-1" slide="up" />
+	<mount x="493" y="297" rotate="true" mirror="false" gib="-1" slide="down" />
+	<mount x="252" y="26" rotate="true" mirror="true" gib="-1" slide="up" />
+	<mount x="252" y="345" rotate="true" mirror="false" gib="-1" slide="down" />
+</weaponMounts>
+<thrusters sync="false">
+    <thruster x="16" y="157">mup_pinnacle_thruster</thruster>
+</thrusters>
+<explosion />
+
