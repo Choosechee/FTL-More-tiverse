@@ -5,6 +5,7 @@
 		<name>Sentient Outskirts</name>
 	</nameList>
 	<trackList>
+		<track>more_pinnacle</track>
 	</trackList>
 	<rarityList>
 		<blueprint name="lanius" rarity="4"/>
@@ -35,30 +36,4 @@
 	<mod-append:sector>SECTOR_ZX_SENTIENTWEAPON</mod-append:sector>
 </mod:findName>
 
-<eventList name="STORELIST_ZX_SENTIENTWEAPON">
-	
-</eventList>
 
-<eventList name="ITEMS_ZX_SENTIENTWEAPON">
-	
-</eventList>
-
-
-<eventList name="NEUTRAL_ZX_SENTIENTWEAPON">
-	
-</eventList>
-
-
-<eventList name="DISTRESS_ZX_SENTIENTWEAPON">
-	
-</eventList>
-
-
-<eventList name="QUEST_ZX_SENTIENTWEAPON">
-	
-</eventList>
-
-
-<eventList name="HOSTILE_ZX_SENTIENTWEAPON">
-	
-</eventList>

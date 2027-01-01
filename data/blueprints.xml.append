@@ -545,7 +545,7 @@
 
 <shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE" layout="mup_zxsentientweaponelite_a" img="mup_zxsentientweaponelite_a">
 	<class>Annihilator Cruiser</class>
-	<name>The Apex</name>
+	<name>The Pinnacle</name>
 	<desc>The Annihilator Cruiser is an advanced vessel capable of dealing with even the strongest foes thanks to its powerful artillery and its elite crew.</desc>
 	<systemList>
 		<artillery power="1" room="1" start="true" weapon="ARTILLERY_REBEL_MISSILE_COPY" img="room_artillery" />
@@ -619,5 +619,166 @@
 	<crewCount amount="1" class="lanius_welder" />
 	<aug name="EX_DRONE_SPEED" />
 	<aug name="EX_ZOLTAN_BYPASS" />
+</shipBlueprint>
+
+<augBlueprint name="ADVANCED_CLOAKING_UPGRADES">
+	<title id="aug_ADVANCED_CLOAKING_UPGRADES_title"/>
+	<desc id="aug_ADVANCED_CLOAKING_UPGRADES_desc"/>
+	<cost>75</cost>
+	<rarity>0</rarity>
+	<stackable>false</stackable>
+</augBlueprint>
+
+
+<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE" layout="mup_zx_pinnacle_a" img="mup_zx_pinnacle_a">
+	<class>Pinnacle Robotics Cruiser</class>
+	<name>Frozen Titan</name>
+	<desc>This Cruiser is the last what is left of Pinnacle Robotics after it's Acquisition by Wentworth Innovations. They have managed to get a Sentient Weapon onboard of their Ship, after they told it of Zenith.</desc>
+	<systemList>
+		<battery power="1" room="18" start="false" img="room_battery" />
+		<cloaking power="1" room="19" start="true" img="room_cloaking_13" />
+		<clonebay power="1" room="1" start="false">
+			<slot>
+				<number>0</number>
+			</slot>
+		</clonebay>
+		<doors power="1" room="14" start="true" img="room_doors_2">
+			<slot>
+				<direction>down</direction>
+				<number>0</number>
+			</slot>
+		</doors>
+		<drones power="4" max="11" room="2" start="true" img="room_drones_13" />
+		<engines power="2" room="5" start="true" img="room_engines_2">
+			<slot>
+				<direction>down</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="1" room="17" start="true" img="room_hacking" />
+		<medbay power="1" room="1" start="true" img="room_medbay_4">
+			<slot>
+				<number>0</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="12" start="false" img="room_mind_9" />
+		<oxygen power="1" room="6" start="true" img="room_oxygen_2" />
+		<pilot power="1" room="0" start="true" img="room_pilot">
+			<slot>
+				<direction>right</direction>
+				<number>0</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="15" start="true" img="room_sensors_2">
+			<slot>
+				<direction>up</direction>
+				<number>0</number>
+			</slot>
+		</sensors>
+		<shields power="2" max="8" room="8" start="true" img="room_shields">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</shields>
+		<teleporter power="1" room="3" start="false" />
+		<temporal power="1" room="4" start="false" />
+		<weapons power="2" max="6" room="10" start="false" img="room_weapons">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>2</weaponSlots>
+	<droneSlots>4</droneSlots>
+	<weaponList missiles="0" count="2" />
+	<droneList drones="20" count="4">
+		<drone name="AMPHI_COMBAT" />
+		<drone name="AMPHI_DEFENSE" />
+		<drone name="COMBAT_1_BEAM" />
+	</droneList>
+	<health amount="30" />
+	<maxPower amount="9" />
+	<crewCount amount="1" class="human_engineer" />
+	<crewCount amount="1" class="human_engineer" />
+	<crewCount amount="1" class="zx_sentient_weapon" />
+	<aug name="ADV_SCANNERS" />
+</shipBlueprint>
+
+<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE_2" layout="mup_zx_pinnacle_b" img="mup_zx_pinnacle_b">
+	<class>Pinnacle Robotics Cruiser</class>
+	<name>Zenith Guardian</name>
+	<desc>The Zenith Guardian Cruiser was built with the help of the engi to further improve the offensive capabilities of the ship.</desc>
+	<systemList>
+		<battery power="1" room="1" start="false" img="room_battery" />
+		<cloaking power="1" room="6" start="true" img="room_cloaking_12" />
+		<clonebay power="1" room="16" start="false">
+			<slot>
+				<number>2</number>
+			</slot>
+		</clonebay>
+		<doors power="1" room="2" start="true" img="room_doors_9">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</doors>
+		<drones power="3" max="8" room="5" start="true" img="room_drones_17" />
+		<engines power="2" room="9" start="true" img="room_engines">
+			<slot>
+				<direction>down</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="1" room="15" start="false" img="room_hacking_8" />
+		<medbay power="1" room="16" start="true" img="room_medbay_7">
+			<slot>
+				<number>2</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="18" start="false" img="room_mind_3" />
+		<oxygen power="1" room="10" start="true" img="room_oxygen" />
+		<pilot power="1" room="0" start="true" img="room_pilot_5">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="19" start="false" img="room_sensors">
+			<slot>
+				<direction>down</direction>
+				<number>1</number>
+			</slot>
+		</sensors>
+		<shields power="2" max="8" room="17" start="true" img="room_shields_6">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</shields>
+		<teleporter power="1" room="7" start="false" />
+		<temporal power="1" room="11" start="false" />
+		<weapons power="1" room="14" start="true" img="room_weapons">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>3</weaponSlots>
+	<droneSlots>3</droneSlots>
+	<weaponList missiles="0" count="3">
+		<weapon name="FOCUS_1" />
+	</weaponList>
+	<droneList drones="11" count="3">
+		<drone name="FOCUS_1_AMP3" />
+	</droneList>
+	<health amount="30" />
+	<maxPower amount="9" />
+	<crewCount amount="1" class="engi" />
+	<crewCount amount="1" class="engi" />
+	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="human_engineer" />
 </shipBlueprint>
 
