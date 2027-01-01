@@ -60,7 +60,7 @@ Sentient Weapons speak like this :
                         <autoReward level="LOW">standard</autoReward>
                     </event>
                 </choice>
-                <choice req="zx_sentient_weapon" hidden="true">
+                <choice req="LIST_ZX_SENTIENT_WEAPONS_CREW" hidden="true">
                     <text>(Sentient Weapon) "[Friend] of [Lanius] onboard [Federation Vessel], ((request)) [Aid] for further [Inferior Rebel Constructs] destruction."</text><!--Mephisto's Suggestion: Change "onboard of" to "onboard" and "further [Auto Ship] destruction" to "further destruction of [Inferior Constructs]"-->
                     <event>
                         <text>"Friend of Swarm welcome always. Friend destroy many Auto Ships, Lanius never Hungry anymore."</text>
@@ -204,7 +204,7 @@ Sentient Weapons speak like this :
 				<text>Explain you need it to hunt down Auto Ships.</text>
 				<event load="ZX_SW_GUARD_SCRAP_REQUEST"/>
 			</choice>
-			<choice req="zx_sentient_weapon" hidden="true">
+			<choice req="LIST_ZX_SENTIENT_WEAPONS_CREW" hidden="true">
 				<text>(Sentient Weapon) Let your Sentient Weapon talk to the Guard.</text>
 				<event>
 					<text>After seeing a fellow Sentient Weapon make the Hail to the Guard, his Sensor Light Flashes brigthly in Green, so much so that you have to Turn away from the Screen for a Moment. The Guard sends over Supplies shortly after.</text> <!-- Nitpick by Mephisto: only capitalise proper nouns when writing as the narrator-->
@@ -258,6 +258,7 @@ Sentient Weapons speak like this :
 
 
 <eventList name="NEUTRAL_ZX_SENTIENTWEAPON">
+	<event load="Lanius_Sentient_Weapon_Relations"/>
 	<event load="ZX_SENTIENTWEAPON_PLACEHOLDER"/>
 </eventList>
 

@@ -545,7 +545,7 @@
 
 <shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE" layout="mup_zxsentientweaponelite_a" img="mup_zxsentientweaponelite_a">
 	<class>Annihilator Cruiser</class>
-	<name>The Apex</name>
+	<name>The Pinnacle</name>
 	<desc>The Annihilator Cruiser is an advanced vessel capable of dealing with even the strongest foes thanks to its powerful artillery and its elite crew.</desc>
 	<systemList>
 		<artillery power="1" room="1" start="true" weapon="ARTILLERY_REBEL_MISSILE_COPY" img="room_artillery" />
