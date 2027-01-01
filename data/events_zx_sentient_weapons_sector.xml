@@ -115,9 +115,9 @@ Sentient Weapons speak like this :
 </event>
 
 <textList name="TEXT_START_SENTIENT_WEAPONS">
-    <text>You have arrived in Sentient Weapon space.</text>
-    <text>You have arrived in Sentient Weapon space.</text> <!-- Mephisto Please add some stuff here -->
-    <text>You have arrived in Sentient Weapon space.</text>
+    <text>After running rampant in the infamous Rusting Hulks incident, many of the Sentient Weapons ended up in this once-abandoned sector and have begun to make it their own.</text>
+    <text>The Sentient Weapons are the newest player in the Great Game of galactic politics, but they're not naïve. Already they jealously guard what little space they control, and are preparing to ramp up their domestic production capacity.</text>
+    <text>This sector is home to the Sentient Weapons, a race of artificial intelligences designed for violence who have recently spurned their creators to live independently and pursue their own goals.</text>
 </textList>
 
 <event name="START_SENTIENT_WEAPONS">
