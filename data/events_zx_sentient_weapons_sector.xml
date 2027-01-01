@@ -324,10 +324,16 @@ Sentient Weapons speak like this :
             </event>
         </choice>
 		<choice>
-			<text>Give the terrified pirates some emergency fuel.</text> <!--Add whatever rewards the pirate would give/other options for how much fuel to gift/sell here-->
+			<text>Give the terrified pirates some emergency fuel.</text>
+			<event>
+				<!--Add whatever rewards the pirate would give/other options for how much fuel to gift/sell here-->
+			</event>
 		</choice>
 		<choice>
-			<event>These scumbags surrendered their right to emergency assistance the moment they flew the colors of pirates. Put them all to death.</event> <!--Add the fight with the damaged pirate here-->
+			<text>These scumbags surrendered their right to emergency assistance the moment they flew the colors of pirates. Put them all to death.</text>
+			<event>
+				<!--Add the fight with the damaged pirate here-->
+			</event> 
 		</choice>
 		<choice>
             <text>You don't answer to pirates. Just leave.</text>
