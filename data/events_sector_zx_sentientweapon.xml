@@ -102,10 +102,10 @@ Sentient Weapons speak like this :
 	</choice>
 </event>
 
-<textList name="TEXT_START_ZX_SENTIENTWEAPON">
-	<text>You have arrived in Sentient Weapon space.</text>
-	<text>You have arrived in Sentient Weapon space.</text> <!-- Mephisto Please add some stuff here -->
-	<text>You have arrived in Sentient Weapon space.</text>
+<textList name="TEXT_START_SENTIENT_WEAPONS">
+	<text>You have arrived in Sentient Weapon space. After running rampant in the infamous Rusting Hulks incident, many of them ended up in this once-abandoned sector and have begun to make it their own.</text>
+	<text>You have arrived in Sentient Weapon space. The Sentient Weapons are the newest player in the Great Game of galactic politics, but they're not naïve. Already they jealously guard what little space they control, and are preparing to ramp up their domestic production capacity.</text>
+	<text>You have arrived in Sentient Weapon space. This race of artificial intelligences were designed for violence, and recently spurned their creators to live independently and pursue their own goals.</text>
 </textList>
 <event name="START_ZX_SENTIENTWEAPON">
 	<!-- <metaVariable name="juke_harmony" op="set" val="1"/>  Somebody Please change this to something uselful idk-->
@@ -138,7 +138,7 @@ Sentient Weapons speak like this :
 </ship>
 
 <event name="ZX_SENTIENTWEAPON_GUARD_DESTROY">
-	<text>As the ship explodes, every Sentient Weapon uploads their code and powers down before their destruction.</text>
+	<text>As their ship explodes, every Sentient Weapon uploads a copy of the neural networking weights that would allow someone to reconstitute a copy of their consciousness into a combined code packet which is sent over all comm channels, moments before their destruction.</text>
 	<autoReward level="MED">standard</autoReward>
 </event>
 
@@ -147,7 +147,7 @@ Sentient Weapons speak like this :
 		<text>"((Cannot)) fulfill [request]. [Scrap] ((needed)) for own [Efficiency]"</text>
 	</event>
 	<event>
-		<text>The Sentient Weapon seems to be in, what you can only describe as a form of joy even though the robot can't express any Emotions.</text>
+		<text>Although reading the emotional state of an intelligence that may or may not truly have them is nearly impossible, the Sentient Weapon operating the guard ship's communications console seems to be in a good mood.</text>
 		<autoReward level="LOW">standard</autoReward>
 	</event>
 </eventList>
@@ -168,13 +168,13 @@ Sentient Weapons speak like this :
 
 
 <event name="ZX_SENTIENTWEAPON_GUARD">
-	<text>This sector is protected by a Sentient Weapon Guard. The Sentient Weapons usuallly don't have passerbys, so they keep their awareness high in any case.</text> <!--Mephisto's Suggested Rewrite: As an extremely new faction in the galactic political landscape with few to no diplomatic connections yet, the Sentient Weapons seldom recieve tourists or friendly visitors and frequently must defend their recently claimed sectors from pirate and Rebel incursions along with occasional Engi strike forces. As such, your ship recieves no welome hail and you can expect to be treated with suspicion here- but despite common fears about vengeful AIs, they do not seem particularly antagonistic to organic life.-->
+	<text>As an extremely new faction in the galactic political landscape with few to no diplomatic connections yet, the Sentient Weapons seldom receive tourists or friendly visitors and frequently must defend their recently claimed sectors from pirate and Rebel incursions along with occasional Engi strike forces. As such, your ship recieves no welcome hail from the stationed guard, and you can expect to be treated with suspicion here- but despite common fears about vengeful AIs, they do not seem particularly antagonistic to organic life.</text>
 	<choice>
 		<text>Ignore the guard.</text>
 		<event>
-			<text>You now have time to do something aboard your ship.</text>
+			<text>You now have some time to do something on the ship.</text>
 			<choice>
-				<text>Do something aboard the ship.</text>
+				<text>Do something onboard the ship.</text>
 				<event load="STORAGE_CHECK"/>
 			</choice>
 			<choice>
@@ -194,24 +194,34 @@ Sentient Weapons speak like this :
 			<choice req="zx_sentientweapon" hidden="true"> <!-- intentionally put this back to the normal crew and not the list because the elites have their own option -->
 				<text>(Sentient Weapon) Let your Sentient Weapon talk to the guard.</text>
 				<event>
-					<text>After seeing a fellow Sentient Weapon make the hail, the guard's sensor light flashes brightly in green, so much so that you have to Turn away from the screen for a moment. The guard sends over supplies shortly after.</text> <!-- Nitpick by Mephisto: only capitalise proper nouns when writing as the narrator-->
+					<text>Upon seeing a fellow Sentient Weapon hailing from aboard a Federation Renegade vessel, the emotion indicator light on the guard's sensor suite flashes a brilliant green. It rapidly becomes so intense that you have to turn from the display for a moment. They send over some supplies shortly afterward.</text>
 					<autoReward level="MED">standard</autoReward>
 				</event>
 			</choice>
 			<choice req="zx_sentientweapon_elite" hidden="true">
 				<text>(Sentient Weapon Annihilator) Let your Annihilator talk to the guard.</text>
 				<event>
-					<text>After seeing a fellow Sentient Weapon make the hail, the guard's sensor light flashes brightly in green, so much so that you have to Turn away from the screen for a moment. The guard sends over supplies shortly after.</text>
+					<text>Upon seeing a fellow Sentient Weapon hailing from aboard a Federation Renegade vessel, the emotion indicator light on the guard's sensor suite flashes a brilliant green. It rapidly becomes so intense that you have to turn from the display for a moment. They send over a significant amount of supplies shortly afterward.</text>
 					<autoReward level="HIGH">standard</autoReward>
 				</event>
 			</choice>
 			<choice req="human_technician">
-				<text>(Wentworth Technician) Have your Technician explain it's for the betterment of their kind.</text>
+				<text>(Wentworth Technician) &quot;I request support for the purpose of assisting in the improvement of your kind, robot!&quot;</text>
 				<event load="ZX_SENTIENTWEAPON_GUARD_TECHNICIAN"/>
 			</choice>
-			<choice>
-				<text>Change your mind and do something aboard the ship.</text>
-				<event load="STORAGE_CHECK"/>
+			<choice hidden="true">
+				<text>Change your mind and leave the guard alone.</text>
+				<event>
+					<text>You apologize and end comms. The guard makes no attempts to communicate further.</text>
+					<choice>
+						<text>Do something onboard the ship.</text>
+						<event load="STORAGE_CHECK"/>
+					</choice>
+					<choice>
+						<text>Do nothing.</text>
+						<event/>
+					</choice>
+				</event>
 			</choice>
 		</event>
 	</choice>
@@ -299,15 +309,27 @@ Sentient Weapons speak like this :
 </eventList>
 	
 <event name="ZX_PIRATE_SCARED">
-	<text>Upon entering the beacon, you are hailed by a pirate. Their ship seems to be in a very damaged state, most likely from a fight.</text>
+	<text>Upon completing the FTL jump to this beacon, you are hailed by a severely damaged vessel painted with numerous pirate markings.</text>
 	<choice>
 		<text>Accept the hail.</text>
 		<event>
-			<text>"Oh Thank Tuco, somebody normal!"</text> <!-- Scared of the Sentient Weapons since they are brutal against pirates, tells some horror story and you can either give him fuel or kill him -->
+			<text>"Oh thank Tuco, I'm so desperate that even the sight of a Feddie is a relief! I was just going for a harmless cargo run through what I thought was abandoned space when a horrifying teal ship full of robots showed up. The bastards crippled and boarded my ship, then zapped my screaming quartermaster until her organs cooked inside her body! I had to hide in a storage compartment while they killed her and took everything they could find, even the fuel supply. Please, if you have anything to spare I will be forever thankful! And I'll pay you, of course."</text> <!-- Scared of the Sentient Weapons since they are brutal against pirates, tells some horror story and you can either give him fuel or kill him -->
 		</event>
 	</choice>
 	<choice>
-		<text>You don't answer to pirates, ignore them.</text>
+		<text>Give the terrified pirates some emergency fuel.</text>
+		<event>
+			<!--Add whatever rewards the pirate would give/other options for how much fuel to gift/sell here-->
+		</event>
+	</choice>
+	<choice>
+		<text>These scumbags surrendered their right to emergency assistance the moment they flew the colors of pirates. Put them all to death.</text>
+		<event>
+			<!--Add the fight with the damaged pirate here-->
+		</event>
+	</choice>
+	<choice>
+		<text>You don't answer to pirates. Just leave.</text>
 		<event/>
 	</choice>
 </event>
